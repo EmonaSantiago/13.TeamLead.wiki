@@ -3,18 +3,17 @@
 * [Wiki fix]()
 * [Code fix]()
 
-* [Feedback 1ste jaars studenten]()
+* [resultaten 1ste jaars studenten]()
 
 # Mijn Aanpak van het TeamLead rol
 
 - Studenten aantoonbaar hebt begeleid bij het uitvoeren van leertaken
 
+### Mijn Wiki Aanpak:
 Te zien aan de wiki's heb ik de basis kunnen leren aan de eerste jaars.
 Zo heb ik vragen kunnen beantwoorden:
 
 "Ik weet niet hoe ik mijn wiki moet organiseren in het team" 
-
-### Mijn Aanpak:
 
 De basis uit kunnen leggen van een read-me en wiki. Het was nog erg onduidelijk voor de eerste jaars hoe een wiki georganiseerd wordt. Wel was er kennis over de development lifecycle. 
 
@@ -44,4 +43,9 @@ Door bijvoorbeeld een dropdown te maken voor je eigen taken:
 ![naam] ([ )]( Inhoud van de dropdown ) )
 </details>
 
-### 1ste jaars Studenten feedback
+- Ook heb ik laten zien hoe je netjes je bewijslast als schetsen kan bewaren. Zo maak je inplaats van een foto een documenten scan. 
+
+### Mijn Code Aanpak:
+
+### Resultaten 1ste jaars
+Kennis van hoe een wiki werkt, Development life cycle verduidelijkt. 
