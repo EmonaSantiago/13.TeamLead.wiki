@@ -1,9 +1,9 @@
 ### Navigeer door deze pagina heen
 
-* [Wiki fix]()
-* [Code fix]()
+* [Wiki fix](https://github.com/EmonaSantiago/13.TeamLead/wiki/Aanpak#mijn-wiki-aanpak)
+* [Code fix](https://github.com/EmonaSantiago/13.TeamLead/wiki/Aanpak#mijn-code-aanpak)
 
-* [resultaten 1ste jaars studenten]()
+* [resultaten 1ste jaars studenten](https://github.com/EmonaSantiago/13.TeamLead/wiki/Aanpak#resultaten-1ste-jaars)
 
 # Mijn Aanpak van het TeamLead rol
 
