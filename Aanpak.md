@@ -46,6 +46,7 @@ Door bijvoorbeeld een dropdown te maken voor je eigen taken:
 - Ook heb ik laten zien hoe je netjes je bewijslast als schetsen kan bewaren. Zo maak je inplaats van een foto een documenten scan. 
 
 ### Mijn Code Aanpak:
+Ik heb gekeken naar hun gezamelijke code. Zo heb ik ook gelijk tips kunnen delen als, Hoe je kleuren op css sneller kangebruiken gezamelijk door een route lijst te maken. Ook hoe je je css netjes naast je html kan plaatsen tijden het coderen. Door split right te openen.
 
 ### Resultaten 1ste jaars
 Kennis van hoe een wiki werkt, Development life cycle verduidelijkt. 
