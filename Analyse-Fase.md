@@ -10,4 +10,4 @@ Deze opdracht is done als je:
 - Tips geven van hoe je een project kan aanpakken
 - Code semantiek 
 
-Volgende stap -> 👩🏻‍🏫[Aanpak]()
+Volgende stap -> 👩🏻‍🏫[Aanpak](https://github.com/EmonaSantiago/13.TeamLead/wiki/Aanpak)
